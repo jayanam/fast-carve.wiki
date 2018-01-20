@@ -4,6 +4,6 @@ It is an addon for hard surface modeling that offers shortcuts for Boolean opera
 
 Introduction videos can be found here:
 
-https://youtu.be/5n8o4cVPgv8
+[![Blender Hardsurface Addon and Python Scripting](http://img.youtube.com/vi/5n8o4cVPgv8/0.jpg)](http://www.youtube.com/watch?v=5n8o4cVPgv8 "Blender Hardsurface Addon and Python Scripting")
 
 https://youtu.be/fF9o8atwcT4
