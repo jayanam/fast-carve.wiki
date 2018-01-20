@@ -6,4 +6,6 @@ Introduction videos can be found here:
 
 [![Blender Hardsurface Addon and Python Scripting](http://img.youtube.com/vi/5n8o4cVPgv8/0.jpg)](http://www.youtube.com/watch?v=5n8o4cVPgv8 "Blender Hardsurface Addon and Python Scripting")
 
-https://youtu.be/fF9o8atwcT4
+[![Fast Carve update and Blender Python Programming Tips](http://img.youtube.com/vi/fF9o8atwcT4/0.jpg)](http://www.youtube.com/watch?v=fF9o8atwcT4"Fast Carve update and Blender Python Programming Tips")
+
+
