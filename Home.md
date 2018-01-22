@@ -1,5 +1,3 @@
-Welcome to the fast-carve wiki!
-
 Fast Carve is an addon for hard surface modeling that offers shortcuts for Boolean operations and allows adding Sharp edges and Bevels to the objects after the operations.
 
 Introduction videos can be found here:
